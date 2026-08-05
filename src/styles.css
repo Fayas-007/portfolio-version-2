@@ -3436,10 +3436,12 @@ body[data-font-theme="original"] .about-name-mask:nth-child(8) {
 }
 
 .footer-contact a {
+  display: inline-block;
   color: #f5f3ef;
   font-family: var(--font-body);
   font-size: clamp(2.1rem, 4vw, 5rem);
   font-weight: 950;
+  letter-spacing: 0;
   line-height: 0.9;
   text-align: center;
   text-decoration: none;
@@ -5451,9 +5453,11 @@ body[data-font-theme="original"] .project-title-row h3 {
 
   .footer-contact a {
     max-width: 100%;
-    font-size: clamp(1.65rem, 8.8vw, 2.8rem);
+    font-size: 2rem;
     line-height: 1;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    white-space: nowrap;
+    word-break: normal;
   }
 
   .footer-link-grid {
@@ -5614,7 +5618,7 @@ body[data-font-theme="original"] .project-title-row h3 {
   }
 
   .footer-contact a {
-    font-size: clamp(1.45rem, 7.8vw, 2.25rem);
+    font-size: 1.35rem;
   }
 }
 
@@ -5647,7 +5651,7 @@ body[data-font-theme="original"] .project-title-row h3 {
   }
 
   .footer-contact a {
-    font-size: clamp(1.25rem, 7.2vw, 1.85rem);
+    font-size: 1.12rem;
   }
 }
 
